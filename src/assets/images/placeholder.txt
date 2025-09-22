@@ -1,0 +1,44 @@
+# Images Placeholder pour IPTV Premium
+
+Pour remplacer ces images placeholder, ajoutez vos propres images dans ce dossier avec les noms suivants :
+
+## Images de fond (Backgrounds)
+- hero-bg.jpg (1920x1080) - Fond de la section hero
+- cta-bg.jpg (1920x1080) - Fond des sections CTA  
+- contact-bg.jpg (1920x1080) - Fond de la page contact
+- about-hero.jpg (1920x1080) - Fond de la page à propos
+- about-section.jpg (800x600) - Image de la section à propos
+- mission-image.jpg (800x600) - Image de la section mission
+
+## Images des packs tarifaires
+- pack-1month.jpg (400x300) - Pack 1 mois
+- pack-6months.jpg (400x300) - Pack 6 mois
+- pack-12months.jpg (400x300) - Pack 12 mois
+
+## Images des articles de blog
+- blog-iptv-2025.jpg (400x250) - Article "Pourquoi choisir l'IPTV en 2025"
+- blog-installation.jpg (400x250) - Article "Comment installer facilement votre abonnement IPTV"
+- blog-sport-channels.jpg (400x250) - Article "Les meilleures chaînes sportives"
+- blog-iptv-vs-satellite.jpg (400x250) - Article "IPTV vs Télévision par satellite"
+- blog-optimisation-internet.jpg (400x250) - Article "Optimiser votre connexion internet"
+- blog-nouveautes-janvier.jpg (400x250) - Article "Les nouveautés IPTV de janvier 2025"
+
+## Images de l'équipe
+- team-marie.jpg (300x300) - Photo de Marie Dubois
+- team-jean.jpg (300x300) - Photo de Jean Martin
+- team-sophie.jpg (300x300) - Photo de Sophie Laurent
+
+## Images des témoignages
+- testimonial1.jpg (200x200) - Photo de Marie Dubois
+- testimonial2.jpg (200x200) - Photo de Jean Martin
+- testimonial3.jpg (200x200) - Photo de Sophie Laurent
+
+## Images générales
+- default-avatar.jpg (200x200) - Avatar par défaut
+- og-image.jpg (1200x630) - Image Open Graph pour les réseaux sociaux
+
+## Recommandations
+- Format : JPG ou PNG
+- Optimiser les images pour le web (compression)
+- Ajouter un texte alternatif descriptif
+- Respecter les dimensions recommandées
